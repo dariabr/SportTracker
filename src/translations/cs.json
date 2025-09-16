@@ -1,0 +1,38 @@
+{
+  "navigation": {
+    "performanceList": "Tréninky",
+    "editPerformance": "Upravit trénink",
+    "addPerformance": "Nový trénink",
+    "back": "Zpět"
+  },
+  "buttons": {
+    "addPerformance": "Přidat trénink",
+    "save": "Uložit",
+    "add": "Přidat"
+  },
+  "fields": {
+    "distance": "Vzdálenost (km)",
+    "duration": "Doba trvání (min)",
+    "heartRate": "Srdeční tep (bpm)",
+    "notes": "Poznámky"
+  },
+  "formFields": {
+    "title": "Název",
+    "date": "Datum",
+    "distance": "Vzdálenost",
+    "duration": "Doba trvání",
+    "heartRate": "Tepová frekvence",
+    "notes": "Poznámky",
+    "placeholders": {
+      "title": "Zadejte název",
+      "distance": "Zadejte vzdálenost",
+      "duration": "Zadejte dobu trvání",
+      "heartRate": "Zadejte tep",
+      "notes": "Zadejte poznámky"
+    }
+  },
+  "errors": {
+    "errorTitle": "Neplatný vstup",
+    "errorInvalidNumber": "Zadejte platné číslo"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "navigation": {
+    "performanceList": "Performances",
+    "editPerformance": "Edit Performance",
+    "addPerformance": "Add Performance",
+    "back": "Back"
+  },
+  "buttons": {
+    "addPerformance": "Add Performance",
+    "save": "Save",
+    "add": "Add"
+  },
+  "fields": {
+    "distance": "Distance (km)",
+    "duration": "Duration (min)",
+    "heartRate": "Heart Rate (bpm)",
+    "notes": "Notes"
+  },
+  "formFields": {
+    "title": "Title",
+    "date": "Date",
+    "distance": "Distance",
+    "duration": "Duration",
+    "heartRate": "Heart Rate",
+    "notes": "Notes",
+    "placeholders": {
+      "title": "Enter title",
+      "distance": "Enter distance",
+      "duration": "Enter duration",
+      "heartRate": "Enter heart rate",
+      "notes": "Enter notes"
+    }
+  },
+  "errors": {
+    "errorTitle": "Invalid input",
+    "errorInvalidNumber": "Please enter a valid number"
+  }
+}

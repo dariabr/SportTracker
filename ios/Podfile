@@ -22,6 +22,9 @@ target 'SportTracker' do
     # An absolute path to your application root.
     :app_path => "#{Pod::Config.instance.installation_root}/.."
   )
+  
+  #   # Подключаем Reanimated
+  # use_reanimated! # <- без :worklets_version
 
   post_install do |installer|
     # https://github.com/facebook/react-native/blob/main/packages/react-native/scripts/react_native_pods.rb#L197-L202
